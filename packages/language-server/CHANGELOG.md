@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.19.4
+
+### Patch Changes
+
+-   fix: add filterText for completion filtering ([#3326](https://github.com/sveltejs/language-tools/pull/3326))
+
+-   fix: skip fallback watcher in content mapper mode ([#3342](https://github.com/sveltejs/language-tools/pull/3342))
+
+-   fix: hide the generated parameter name hint on attachments ([#3316](https://github.com/sveltejs/language-tools/pull/3316))
+
 ## 0.19.3
 
 ### Patch Changes
